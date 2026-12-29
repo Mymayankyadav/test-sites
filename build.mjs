@@ -32,4 +32,7 @@ out += '\nglobalThis.shops.parts = { LISTINGS: LISTINGS, KITCHENS: KITCHENS, ARE
 
 mkdirSync(join(root, 'out'), { recursive: true });
 writeFileSync(join(root, 'out', 'shops.js'), out);
+const names = readdirSync(join(root, 'sites')).filter((n) => existsSync(join(root, 'sites', n, 'site.js'))).sort();
+writeFileSync(join(root, 'server', 'all-sites.js'), '// Written by build.mjs: every site in sites/.\n' + names.map((n) => 'import ' + n + " from '../sites/" + n + "/site.js';\n").join('') + 'export const sites = { ' + names.join(', ') + ' };\n');
+console.log('sites: ' + names.join(', '));
 console.log('out/shops.js', Buffer.byteLength(out), 'bytes');

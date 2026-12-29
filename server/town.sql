@@ -12,6 +12,9 @@ create index if not exists mail_person on town.mail (person, id desc);
 create table if not exists town.stock (site text, key text, used int not null, at timestamptz not null default now(), primary key (site, key));
 -- changed from outside while testing: signIn, minutes (how long a sign-in lasts), slow (ms), down (true or words), ahead (minutes the shop's clock is ahead). site '*' = all
 create table if not exists town.rules (site text primary key, data jsonb not null default '{}');
+-- the memory of a whole site in sites/, one row each
+create table if not exists town.shared (site text primary key, version int not null default 1, data jsonb not null);
+alter table town.shared enable row level security;
 create sequence if not exists town.number start 20481;
 alter table town.sessions enable row level security; alter table town.people enable row level security; alter table town.orders enable row level security;
 alter table town.mail enable row level security; alter table town.stock enable row level security; alter table town.rules enable row level security;
@@ -37,6 +40,7 @@ begin
     'orders', (select coalesce(jsonb_agg(o.data order by o.placed), '[]') from (select data, placed from town.orders where site = p_site
         and ((s.person <> '' and person = s.person) or (person = '' and session <> '' and session = s.id)) order by placed desc limit 30) o),
     'stock', (select coalesce(jsonb_object_agg(key, used), '{}') from town.stock where site = p_site and at > now() - interval '2 days'),
+    'shared', (select jsonb_build_object('version', version, 'data', data) from town.shared where site = p_site),
     'number', case when p_writes then nextval('town.number') end);
 end $$;
 
@@ -55,6 +59,11 @@ begin
     else update town.people set version = version + 1, data = x -> 'data' where site = v_site and name = x ->> 'name' and version = (x ->> 'version')::int; end if;
     get diagnostics n = row_count; if n <> 1 then raise exception 'again' using errcode = 'PT409'; end if;
   end loop;
+  if p ? 'shared' then
+    if (p #>> '{shared,version}')::int = 0 then insert into town.shared (site, data) values (v_site, p #> '{shared,data}') on conflict do nothing;
+    else update town.shared set version = version + 1, data = p #> '{shared,data}' where site = v_site and version = (p #>> '{shared,version}')::int; end if;
+    get diagnostics n = row_count; if n <> 1 then raise exception 'again' using errcode = 'PT409'; end if;
+  end if;
   insert into town.orders (site, number, person, session, data) select v_site, o ->> 'number', o ->> 'person', coalesce(s ->> 'id', ''), o -> 'data' from jsonb_array_elements(p -> 'orders') o;
   insert into town.stock as t (site, key, used) select v_site, k ->> 'key', (k ->> 'add')::int from jsonb_array_elements(p -> 'stock') k on conflict (site, key) do update set used = t.used + excluded.used, at = now();
   insert into town.mail (person, sender, words, at) select m ->> 'to', m ->> 'from', m ->> 'words', (m ->> 'at')::bigint from jsonb_array_elements(p -> 'mail') m;

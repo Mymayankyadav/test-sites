@@ -9,12 +9,12 @@ import { makeTown } from './server/town.js';
 const root = dirname(fileURLToPath(import.meta.url)), copy = (v) => JSON.parse(JSON.stringify(v));
 /** The same promises as server/town.sql, without a database. */
 export function memoryStore() {
-  const t = { sessions: {}, people: {}, orders: [], mail: [], stock: {}, rules: {}, number: 20480 };
+  const t = { sessions: {}, people: {}, orders: [], mail: [], stock: {}, rules: {}, shared: {}, number: 20480 };
   return {
     t,
     async open(q) {
       const found = t.sessions[q.session], s = found && found.site === q.site ? found : null, who = [s && s.person, s && s.data.asked, q.name].filter(Boolean);
-      return copy({ rules: { ...t.rules['*'], ...t.rules[q.site] }, session: s && { version: s.version, data: s.data }, stock: t.stock[q.site] || {}, number: q.writes ? ++t.number : null,
+      return copy({ rules: { ...t.rules['*'], ...t.rules[q.site] }, session: s && { version: s.version, data: s.data }, stock: t.stock[q.site] || {}, shared: t.shared[q.site] || null, number: q.writes ? ++t.number : null,
         people: Object.fromEntries(who.filter((n) => t.people[q.site + '/' + n]).map((n) => [n, t.people[q.site + '/' + n]])),
         orders: t.orders.filter((o) => o.site === q.site && s && (s.person ? o.person === s.person : !o.person && o.session === q.session)).map((o) => o.data) });
     },
@@ -22,6 +22,8 @@ export function memoryStore() {
       const s = c.session, old = s && t.sessions[s.was || s.id];
       if (s && (old ? old.version : 0) !== s.version) return false;
       for (const p of c.people) if (((t.people[c.site + '/' + p.name] || {}).version || 0) !== p.version) return false;
+      if (c.shared && ((t.shared[c.site] || {}).version || 0) !== c.shared.version) return false;
+      if (c.shared) t.shared[c.site] = { version: c.shared.version + 1, data: copy(c.shared.data) };
       if (s) { if (s.was) delete t.sessions[s.was]; t.sessions[s.id] = { site: c.site, version: s.version + 1, person: s.person, data: copy(s.data) }; }
       for (const p of c.people) t.people[c.site + '/' + p.name] = { version: p.version + 1, data: copy(p.data) };
       for (const o of c.orders) t.orders.push({ site: c.site, person: o.person, session: s ? s.id : '', data: copy(o.data) });
@@ -34,7 +36,8 @@ export function memoryStore() {
 }
 export async function startPreview(port, store = memoryStore(), now = Date.now) {
   vm.runInThisContext(readFileSync(join(root, 'out', 'shops.js'), 'utf8'));
-  const town = makeTown({ shops: globalThis.shops, store, now }), types = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml' };
+  const { sites } = await import('./server/all-sites.js');
+  const town = makeTown({ shops: globalThis.shops, sites, store, now, feed: async (n) => { const f = join(root, 'sites', n, 'feed.json'); return existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : []; } }), types = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml' };
   const server = createServer(async (req, res) => {
     const path = decodeURIComponent(req.url.split('?')[0]);
     if (path.startsWith('/town/')) {

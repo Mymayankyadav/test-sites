@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>The Wall</title>
+<style>body{margin:0 auto;max-width:560px;padding:18px;font:17px/1.5 system-ui,sans-serif;background:#eee7dc;color:#2b2320}form{display:flex;gap:8px;margin:12px 0}input{flex:1;min-width:0;font:inherit;padding:10px}button{font:inherit;padding:10px 16px;border:0;border-radius:4px;background:#8c3b22;color:#fff}li{background:#fff;margin:8px 0;padding:10px 12px;list-style:none}ul{padding:0}footer{font-size:13px;color:#6b5f57}</style></head><body>
+<h1>The Wall</h1><p id="who"></p><div id="door"></div><p id="say" role="alert"></p><ul id="lines"></ul><footer>A made-up site for tests. Take a made-up name.</footer>
+<script src="town.js"></script><script>
+var $ = function (id) { return document.getElementById(id); }, clean = function (t) { var d = document.createElement('div'); d.textContent = t; return d.innerHTML; };
+function door() {
+  $('who').textContent = town.me ? 'You are ' + town.me.name + '.' : 'Sign in to write.';
+  $('door').innerHTML = town.me ? '<form id="write"><input id="words" aria-label="Your line"><button>Write</button></form><button id="out">Sign out</button>' : '<form id="name"><input id="mine" aria-label="Name" autocomplete="username"><button>Send me a code</button></form>';
+}
+function draw(d) { if (d.error) { $('say').textContent = d.error; return; } $('say').textContent = ''; $('lines').innerHTML = d.lines.map(function (l) { return '<li><b>' + clean(l.who) + '</b> ' + clean(l.words) + '</li>'; }).join(''); }
+document.addEventListener('submit', function (e) {
+  e.preventDefault();
+  if (e.target.id === 'name') town.askCode($('mine').value).then(function (d) { if (d.error) return $('say').textContent = d.error;
+    $('door').innerHTML = '<p>A code is in <a target="_blank" href="' + town.postbox(d.name) + '">the postbox</a>.</p><form id="code"><input id="digits" aria-label="Code" inputmode="numeric" autocomplete="one-time-code"><button>Sign in</button></form>'; });
+  if (e.target.id === 'code') town.giveCode($('digits').value).then(function (d) { $('say').textContent = d.error || ''; });
+  if (e.target.id === 'write') town.post('/lines', { words: $('words').value }).then(function (d) { draw(d); if (d.ok) $('words').value = ''; });
+});
+document.addEventListener('click', function (e) { if (e.target.id === 'out') town.signOut(); });
+town.on(function (me, over) { door(); if (over) $('say').textContent = 'You were signed out.'; });
+door(); town.get('/lines').then(draw);
+</script></body></html>
