@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 214" fill="none">
+  <title>Clock tower and the covered walk at Meridian</title>
+  <defs>
+    <pattern id="brick" width="14" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0 .5h14M0 4h14M3 0v4m8 0v3" stroke="#a66d44" opacity=".29" stroke-width=".7"/>
+    </pattern>
+    <pattern id="roof" width="10" height="7" patternUnits="userSpaceOnUse">
+      <path d="M-3 7 2 0M2 7l5-7M7 7l5-7" stroke="#fee6a9" opacity=".42"/>
+    </pattern>
+    <g id="window" stroke="#20534a" stroke-width="1.6">
+      <path d="M0 32V10a9 9 0 0 1 18 0v22Z" fill="#416d5d"/>
+      <path d="M4 32V10a5 5 0 0 1 10 0v22Z" fill="#f7d78f"/>
+      <path d="M9 5v27M4 15h10"/>
+      <path d="M-2 32h22v3H-2z" fill="#fff1ca"/>
+    </g>
+    <g id="wing">
+      <path d="M3 115h128v87H3z" fill="#f4deb1"/>
+      <path d="M3 115h128v87H3z" fill="url(#brick)"/>
+      <path d="M-3 116 18 91h116l-4 25Z" fill="#2a6254"/>
+      <path d="M-3 116 18 91h116l-4 25Z" fill="url(#roof)"/>
+      <path d="M0 117h134v6H0zM0 164h132v4H0z" fill="#fff3d0"/>
+      <use href="#window" x="11" y="126"/><use href="#window" x="43" y="126"/>
+      <use href="#window" x="75" y="126"/><use href="#window" x="107" y="126"/>
+      <path d="M7 202v-18a11 11 0 0 1 22 0v18M39 202v-18a11 11 0 0 1 22 0v18M71 202v-18a11 11 0 0 1 22 0v18M103 202v-18a11 11 0 0 1 22 0v18" fill="#225448"/>
+    </g>
+    <g id="cypress" fill="#53836a" stroke="#285c50" stroke-width="1.6" stroke-linejoin="round">
+      <path d="M0 1c7 4 19 74 17 86-2 15-5 23-17 24-27-1-16-59 0-110Z"/>
+      <path d="M0 45v78M0 66l7-14M0 80l-9-13M0 94l12-16M0 101l-11-14" fill="none"/>
+    </g>
+    <g id="leaf" fill="#96ad79" stroke="#285c50" stroke-width="1.5">
+      <path d="M0 82c-32 2-31-25-22-30-6-12-1-23 9-25C-14 0 15-6 16 26c11 3 15 13 10 23 10 18-2 36-26 33Z"/>
+      <path d="M0 36v72M0 54l11-14M0 64l-15-17M0 79l18-19" fill="none"/>
+    </g>
+  </defs>
+  <circle cx="313" cy="99" r="83" fill="#efc77e" opacity=".77"/>
+  <g stroke="#709083" stroke-width="1.4" stroke-linecap="round">
+    <path d="M95 63h127m153-7h81M22 109h63M106 55h48m229-6h37M16 116h39"/>
+    <path d="M126 55c6-11 23-15 32-8 7-15 35-18 42 8h8m192-6q4-16 22-9 5-15 23-9m-61 100q11-32 19-14 10-36 29-32 14-15 28 8"/>
+  </g>
+  <g stroke="#24594d" stroke-linejoin="round" stroke-width="1.65">
+    <path d="M161 18q6-3 11 4 4-9 12-9m-37 22q6-3 11 3 3-8 11-8m201-6q6-3 11 4 4-9 12-9"/>
+    <use href="#cypress" transform="translate(109 73) scale(1.1)"/>
+    <use href="#cypress" transform="translate(437 72) scale(1.1)"/>
+    <use href="#wing" transform="translate(95 0)"/>
+    <use href="#wing" transform="translate(445 0) scale(-1 1)"/>
+    <path d="M230 62h79v141h-79z" fill="#f7deb4"/>
+    <path d="M230 62h79v141h-79z" fill="url(#brick)"/>
+    <path d="M291 65h18v138h-18z" fill="#d1996f"/>
+    <path d="M267 29V2h3v27M271 3q14-5 24 0t18-1l-5 8 6 8q-12 3-27-1-9-2-16 1Z" fill="#b64c2e"/>
+    <path d="M226 62l17-9c4-19 9-24 26-32 17 8 22 13 26 32l18 9Z" fill="#296453"/>
+    <path d="M243 53h52M269 21q-10 14-11 32m11-32q10 14 11 32" stroke="#f1d492" fill="none"/>
+    <path d="M226 61h87v6h-87z" fill="#fdf1ce"/>
+    <circle cx="263" cy="90" r="19" fill="#fff3d4"/>
+    <circle cx="263" cy="90" r="15.5" stroke-dasharray="1.4 6.7" stroke-width="3"/>
+    <path d="M263 80v11l9 3" stroke-width="2.4"/>
+    <path d="M210 139l52-27 64 27v6H210z" fill="#f6d295"/>
+    <path d="M220 138l42-20 46 20Z" fill="#f9ecc8"/>
+    <circle cx="263" cy="131" r="4" fill="#bd5c38"/>
+    <path d="M221 145h91v57h-91z" fill="#26594d"/>
+    <path d="M252 202v-32a11 11 0 0 1 22 0v32z" fill="#ecb874"/>
+    <path d="M263 160v42M252 172h22"/>
+    <path d="M217 145h10v57h-10zM237 145h10v57h-10zM279 145h10v57h-10zM300 145h10v57h-10z" fill="#fff1c6"/>
+    <path d="M212 199h105v4H212zM207 203h115v4H207zM202 207h125v5H202z" fill="#f3d093"/>
+    <use href="#leaf" transform="translate(77 105) scale(1.02)"/>
+    <use href="#leaf" transform="translate(448 94) scale(1.15)"/>
+    <use href="#cypress" transform="translate(126 98) scale(.94)"/>
+    <use href="#cypress" transform="translate(397 104) scale(.88)"/>
+    <path d="M14 209q7-15 23-11-5-16 13-13 6-24 33-3 18-19 30 7 5-10 18-3 7-16 25-8 21-20 34 2 15-2 23 18l-17 13H14Zm317 1-9-8q8-22 30-15 8-23 29-7 12-11 25 1 15-21 25-4 20-18 34 8 18-5 25 14 15-3 19 11Z" fill="#346c58"/>
+    <path d="M30 213h477"/>
+  </g>
+</svg>

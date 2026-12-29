@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#fcfbf7">
+  <title>Dakiya · Mail</title>
+  <link rel="icon" href="art/swift.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="mail.css">
+  <script defer src="town.js"></script>
+  <script defer src="ink.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="write.js"></script>
+</head>
+<body>
+  <div id="splash" role="status"><img src="art/swift.svg" width="78" alt="">Opening your mailbox…</div>
+  <section id="door" hidden>
+    <div class="welcome">
+      <div class="landscape"><img src="art/welcome.svg" alt="A swift carries a letter over green hills"></div>
+      <div class="entry">
+        <div class="brand"><img src="art/swift.svg" width="48" alt="">Dakiya</div>
+        <h1 id="greeting">Welcome to your mail</h1>
+        <p id="intro">Use a made-up name. We’ll send a sign-in code to your postbox.</p>
+        <form id="ask">
+          <label for="name">Made-up name</label>
+          <input id="name" name="name" maxlength="24" autocomplete="username" placeholder="e.g. Ravi" required>
+          <button class="primary" type="submit">Send me a code</button>
+        </form>
+        <form id="verify" hidden>
+          <a id="postbox" target="_blank" rel="noopener">Open postbox</a>
+          <label for="digits">Six-digit code</label>
+          <input id="digits" name="code" inputmode="numeric" maxlength="6" autocomplete="one-time-code" placeholder="000000" required>
+          <button class="primary" type="submit">Sign in</button>
+          <button class="text" type="button" data-act="again">Use another name or code</button>
+        </form>
+        <div id="auth-state" role="alert"></div>
+      </div>
+    </div>
+    <p class="disclaimer">A made-up mail service. No real names or mail.</p>
+  </section>
+  <div id="mail" hidden>
+    <aside id="rail" aria-label="Mailbox"></aside>
+    <main id="main">
+      <div id="top"></div>
+      <div id="new-mail" aria-live="polite"></div>
+      <div id="quota"></div>
+      <div id="problem" role="alert"></div>
+      <div id="content"></div>
+      <footer>A made-up mail service by Dakiya</footer>
+    </main>
+  </div>
+  <dialog id="drawer" aria-label="Folders"></dialog>
+  <dialog id="preview" aria-label="File preview"></dialog>
+  <div id="toast" aria-live="polite"></div>
+  <noscript>Turn on JavaScript to open this made-up mailbox.</noscript>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>Safar · Train tickets</title>
+  <link rel="icon" href="brand.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="town.js"></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header id="top">
+    <nav aria-label="Safar">
+      <a href="#home" class="brand"><img src="brand.svg" width="39" height="36" alt="">Safar</a>
+      <a href="#journeys" id="journeys-link">My journeys</a>
+      <button id="account" class="outline small">Sign in</button>
+    </nav>
+  </header>
+  <div id="loading" role="status"><span class="spin"></span><span id="progress">Loading trains…</span></div>
+  <div id="alert" role="alert" hidden></div>
+  <main tabindex="-1" id="main"></main>
+  <noscript>Turn on JavaScript to search the made-up Safar railway.</noscript>
+  <footer>Safar is a made-up railway. No real tickets or payments.</footer>
+  <dialog id="modal" aria-labelledby="dialog-title"></dialog>
+</body>
+</html>

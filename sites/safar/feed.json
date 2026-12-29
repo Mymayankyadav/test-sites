@@ -1,0 +1,64 @@
+[
+  { "at": "2026-12-29 07:35", "rules": { "taken": ["1201:5C", "1204:3D"] }, "why": "Two harbour groups reserve window and aisle seats." },
+  { "at": "2026-12-29 10:00", "rules": { "late": { "1202": 18 } }, "why": "River Mail waits for a connecting bus." },
+  { "at": "2026-12-29 11:25", "rules": { "late": null, "platform": { "1204": "6" } }, "why": "The bus arrives. Evening departures move for lamp repairs." },
+  { "at": "2026-12-29 21:15", "rules": { "platform": null, "taken": [] }, "why": "The lamps are working and group allocations end." },
+
+  { "at": "2026-12-30 06:05", "rules": { "late": { "1289": 25 } }, "why": "Fog slows the morning climb to Pinecross." },
+  { "at": "2026-12-30 09:40", "rules": { "late": null }, "why": "The hill line clears." },
+  { "at": "2026-12-30 17:50", "rules": { "taken": ["1277:2D", "1277:3D", "1277:5D"] }, "why": "South coast window seats are set aside for a club." },
+
+  { "at": "2026-12-31 07:15", "rules": { "taken": [], "queue": 214 }, "why": "New Year bookings open during the morning rush." },
+  { "at": "2026-12-31 08:45", "rules": { "queue": 0, "platform": { "1202": "5" } }, "why": "The rush ends and the station opens an extra platform." },
+  { "at": "2026-12-31 15:10", "rules": { "platform": null, "off": ["1204"] }, "why": "The night train is withdrawn for bridge work." },
+  { "at": "2026-12-31 19:25", "rules": { "taken": ["1201:1B", "1201:3D", "1202:1A"] }, "why": "More people switch to morning trains." },
+
+  { "at": "2027-01-01 05:15", "rules": { "off": [], "taken": [], "late": { "1201": 35, "1277": 20 } }, "why": "The bridge reopens with speed limits." },
+  { "at": "2027-01-01 09:40", "rules": { "late": null, "queue": 95 }, "why": "The line is clear and return bookings peak." },
+  { "at": "2027-01-01 11:30", "rules": { "queue": 0 }, "why": "The booking desk catches up." },
+  { "at": "2027-01-01 18:20", "rules": { "platform": { "1204": "7" } }, "why": "Fireworks crowds use the east entrance." },
+
+  { "at": "2027-01-02 05:50", "rules": { "platform": null, "taken": ["1249:5C", "1249:2D"] }, "why": "Hill walkers reserve the weekend branch." },
+  { "at": "2027-01-02 12:05", "rules": { "late": { "1251": 12 } }, "why": "A late crossing slows Lagoon Local." },
+  { "at": "2027-01-02 16:00", "rules": { "late": null, "taken": [] }, "why": "Normal service resumes on the branch." },
+
+  { "at": "2027-01-03 08:10", "rules": { "taken": ["1202:1A", "1202:1B"] }, "why": "The last two seats on River Mail go to a family." },
+  { "at": "2027-01-03 11:45", "rules": { "taken": ["1202:1A"] }, "why": "One family member changes plans." },
+  { "at": "2027-01-03 18:35", "rules": { "taken": [] }, "why": "The final group block is released." },
+
+  { "at": "2027-01-04 06:00", "rules": { "platform": { "1201": "4" } }, "why": "Gulmohar refreshes the platform boards." },
+  { "at": "2027-01-04 10:15", "rules": { "platform": null, "late": { "1203": 40 } }, "why": "The boards are ready. A signal check holds the local." },
+  { "at": "2027-01-04 14:20", "rules": { "late": { "1203": 15 } }, "why": "The local recovers time." },
+  { "at": "2027-01-04 16:15", "rules": { "late": null }, "why": "All harbour services are back on schedule." },
+
+  { "at": "2027-01-05 07:20", "rules": { "taken": ["1289:6A", "1289:6D"] }, "why": "A school outing uses the rear windows." },
+  { "at": "2027-01-05 12:05", "rules": { "taken": [] }, "why": "The school switches to a coach." },
+  { "at": "2027-01-05 19:45", "rules": { "platform": { "1204": "2A" } }, "why": "Evening freight uses the main track." },
+
+  { "at": "2027-01-06 05:35", "rules": { "platform": null, "late": { "1201": 22 } }, "why": "Freight clears after a slow overnight run." },
+  { "at": "2027-01-06 08:00", "rules": { "late": null, "queue": 66 }, "why": "A small queue forms as weekend bookings open." },
+  { "at": "2027-01-06 08:50", "rules": { "queue": 0 }, "why": "The extra desk opens." },
+  { "at": "2027-01-06 16:30", "rules": { "off": ["1289"] }, "why": "The hill express goes in for a brake inspection." },
+
+  { "at": "2027-01-07 05:45", "rules": { "off": [] }, "why": "The hill express passes its inspection." },
+  { "at": "2027-01-07 13:25", "rules": { "platform": { "1203": "6" } }, "why": "A cleaning crew needs the usual bay." },
+  { "at": "2027-01-07 17:50", "rules": { "platform": null }, "why": "The usual bay returns to use." },
+
+  { "at": "2027-01-08 07:35", "rules": { "taken": ["1201:1A", "1201:1B", "1204:2A"] }, "why": "Weekend tour groups confirm their seats." },
+  { "at": "2027-01-08 12:10", "rules": { "taken": ["1204:2A"], "hold": 360 }, "why": "Morning blocks are released. The desk allows extra time for group names." },
+  { "at": "2027-01-08 16:20", "rules": { "hold": 300, "queue": 148 }, "why": "The evening peak starts with the usual five-minute hold." },
+  { "at": "2027-01-08 19:45", "rules": { "queue": 0, "taken": [] }, "why": "The Friday crowd thins." },
+
+  { "at": "2027-01-09 06:10", "rules": { "late": { "1249": 28, "1201": 10 } }, "why": "Light fog affects two early departures." },
+  { "at": "2027-01-09 08:40", "rules": { "late": null }, "why": "Fog lifts in both valleys." },
+  { "at": "2027-01-09 15:05", "rules": { "platform": { "1252": "2" } }, "why": "An extra market train takes the outer track." },
+
+  { "at": "2027-01-10 07:50", "rules": { "platform": null, "taken": ["1202:1B"] }, "why": "The market closes and a late booking reaches River Mail." },
+  { "at": "2027-01-10 11:30", "rules": { "taken": [] }, "why": "The morning reservation block ends." },
+  { "at": "2027-01-10 19:20", "rules": { "late": { "1204": 32 } }, "why": "Moonrise Express is held for a ferry." },
+
+  { "at": "2027-01-11 05:45", "rules": { "late": null }, "why": "The overnight connection is complete." },
+  { "at": "2027-01-11 09:30", "rules": { "platform": { "1202": "3" }, "taken": ["1201:2D"] }, "why": "A morning track change and a temporary window block." },
+  { "at": "2027-01-11 12:10", "rules": { "platform": null }, "why": "The usual platform is ready." },
+  { "at": "2027-01-11 17:45", "rules": { "taken": [] }, "why": "All temporary reservations have cleared." }
+]

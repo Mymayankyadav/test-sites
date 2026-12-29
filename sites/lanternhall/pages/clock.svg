@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270">
+ <title>Clockwork illustrated with a brass dial and exposed wheels</title>
+ <defs>
+  <g id="wheel" fill="none" stroke="#9d6545">
+   <circle r="54" stroke-width="12" stroke-dasharray="8 6.137"/><circle r="46" stroke-width="7"/><circle r="16" stroke-width="7"/>
+   <path d="M-46 0h28m36 0h28M0-46v28m0 36v28m-32-78 20 20m24 24 20 20m0-64L12-12m-24 24-20 20" stroke-width="9"/>
+  </g>
+  <radialGradient id="face"><stop stop-color="#fbe4aa"/><stop offset="1" stop-color="#eebd6e"/></radialGradient>
+  <pattern id="flecks" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#eebd6e" opacity=".18"/></pattern>
+ </defs>
+ <path fill="#352125" d="M0 0h480v270H0z"/><path fill="url(#flecks)" d="M0 0h480v270H0z"/>
+ <use href="#wheel" transform="translate(65 152) scale(1.48)"/><use href="#wheel" transform="translate(142 32)"/><use href="#wheel" transform="translate(427 236) scale(1.9)"/><use href="#wheel" transform="translate(371 76) scale(.95)"/>
+ <circle cx="240" cy="140" r="103" fill="#231922" stroke="#d99559" stroke-width="4"/>
+ <circle cx="240" cy="140" r="91" fill="url(#face)"/><circle cx="240" cy="140" r="80" stroke="#784132" stroke-width="7" stroke-dasharray="2 6.378" fill="none"/>
+ <circle cx="240" cy="140" r="74" stroke="#502834" stroke-width="12" stroke-dasharray="3 35.74" fill="none"/>
+ <path d="M240 140l-41-21m41 21 49-42" stroke="#321f24" fill="none" stroke-width="8" stroke-linecap="round"/>
+ <path d="M248 115l-30 95" stroke="#ac442c" stroke-width="3"/><circle cx="240" cy="140" r="9" fill="#4b2620"/><circle cx="240" cy="140" r="4" fill="#ffd590"/>
+</svg>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" preserveAspectRatio="xMidYMax slice">
+ <title>A vermilion express crosses the mountain valley at sunrise</title>
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#fdf3de"/><stop offset=".68" stop-color="#ffdda6"/><stop offset="1" stop-color="#ffa562"/></linearGradient>
+  <linearGradient id="tip" x2=".25" y2="1"><stop stop-color="#ff8355"/><stop offset=".5" stop-color="#ec4c23"/><stop offset="1" stop-color="#ca391c"/></linearGradient>
+  <linearGradient id="glass" x2=".25" y2="1"><stop stop-color="#468889"/><stop offset=".45" stop-color="#1c505a"/><stop offset="1" stop-color="#11343c"/></linearGradient>
+  <path id="fir" d="M0 0l-7 18h4l-8 18h6l-9 19h12v9h4v-9h12L5 36h6L3 18h4z"/>
+  <g id="pines">
+   <use href="#fir" transform="translate(0 10) scale(.8)"/><use href="#fir" x="18"/><use href="#fir" transform="translate(32 26) scale(.55)"/>
+   <use href="#fir" transform="translate(50 4) scale(.94)"/><use href="#fir" transform="translate(68 22) scale(.64)"/>
+  </g>
+  <g id="coach">
+   <path d="M0 4Q0 0 5 0h136q4 0 4 4v49H0" fill="#fff7de"/>
+   <path d="M0 5V3q0-4 6-4h131q8 0 8 6" fill="#71918b"/>
+   <path fill="#123c44" d="M0 11h145v20H0z"/>
+   <path fill="#ec4a24" d="M0 38h145v7H0z"/>
+   <path fill="#c1d4c4" d="M0 46h145v5H0z"/>
+   <path fill="#133a41" d="M0 50h145v6H0zm6 5h21v6H6zm107 0h24v6h-24z"/>
+   <g fill="#76a9a3">
+    <rect x="7" y="14" width="15" height="13" rx="2"/><rect x="28" y="14" width="15" height="13" rx="2"/>
+    <rect x="49" y="14" width="15" height="13" rx="2"/><rect x="70" y="14" width="15" height="13" rx="2"/>
+    <rect x="91" y="14" width="15" height="13" rx="2"/><rect x="112" y="14" width="15" height="13" rx="2"/>
+   </g>
+   <path fill="#ed5929" d="M131 7h11v42h-11z"/><rect x="133" y="13" width="7" height="17" rx="2" fill="#1c4248"/>
+   <path fill="#fff" opacity=".3" d="M17 14h5l-9 13H8zm42 0h5l-9 13h-5zm21 0h5l-9 13h-5zm42 0h5l-9 13h-5z"/>
+   <rect x="145" y="6" width="4" height="46" fill="#1c4846"/>
+  </g>
+  <g id="roof"><path d="M0 13H36V33H0z" fill="#ffe5af"/><path d="M-5 13L8 0h32l6 13z" fill="#bd5a3c"/><path d="M4 18h5v7H4zm13 0h5v15h-5zm10 0h5v7h-5z" fill="#5f7d72"/></g>
+ </defs>
+ <path fill="url(#sky)" d="M0 0H960V340H0z"/>
+ <circle cx="614" cy="120" r="84" fill="#ffd58a" opacity=".7"/>
+ <circle cx="614" cy="120" r="68" fill="#ffad4a"/>
+ <g stroke="#fff4d7" fill="none" stroke-linecap="round">
+  <path d="M369 117h146m-49-7h70m126-65h105m-72-7h49M75 94h156m516-10h176" stroke-width="5"/>
+  <path d="M486 122h86m-412-13h22m345 25h132m-78 12h49m26-95h54m41 30h85" stroke-width="2"/>
+ </g>
+ <g transform="translate(75 -4)" fill="none" stroke="#305858" stroke-width="2.5" stroke-linecap="round">
+  <path d="M527 59q12-4 17 3 4-12 14-13m-60 32q10-3 14 3 2-8 12-10m56-5q7-3 11 2 1-7 9-8"/>
+ </g>
+ <path fill="#d6b782" d="M0 148L62 100l51 25 69-43 48 44 36-12 68 35 57-13 55 14 72-32 40 25 20-7 30 11 70-28 46-28 59 27 86-54 34 16 22-12 35 14v252H0"/>
+ <path fill="#9cae87" d="M0 173l102-56 66 36 61-14 39 9 27-10 69 32 68-18 62 7 36-8 25 6 73-19 43 3 55-14 79-28 33 7 87-53 35-7v286H0"/>
+ <path fill="#5e9482" d="M0 151l72-18 48 16 72-8 39 25 49-6 69 31 108-4 51-11 85 1 44-12 44 4 69-34 64-2 56-33 90-40v273H0"/>
+ <g fill="#387b73">
+  <use href="#pines" transform="translate(816 83) scale(1.2)"/><use href="#pines" transform="translate(898 38) scale(1.7)"/>
+  <use href="#pines" transform="translate(707 119) scale(.87)"/><use href="#pines" transform="translate(773 114) scale(.8)"/>
+ </g>
+ <path fill="#34786d" d="M0 206l128-42 83-1 46 12 77 8 60 19 50-6 116 9 170-41 150-38 80-7v221H0"/>
+ <g transform="translate(177 157) scale(.86)"><use href="#roof" x="44" y="7"/><use href="#roof" x="91" y="18"/><use href="#roof" x="137" y="21"/><use href="#roof" x="66" y="31"/></g>
+ <path fill="#e6b761" d="M0 172q89-17 224 24 45 9 152 10 51 4 98 32L0 276"/>
+ <path fill="#dd8e48" d="M0 193q120-17 228 28L0 252"/>
+ <path fill="#e1db8a" d="M177 245l160-28 103-4 45 31-268 61"/>
+ <g fill="#236459">
+  <use href="#pines" transform="translate(21 112) scale(1.85)"/><use href="#pines" transform="translate(102 175) scale(1)"/>
+  <use href="#pines" transform="translate(300 181) scale(.72)"/><use href="#pines" transform="translate(375 192) scale(.6)"/>
+ </g>
+ <g transform="translate(0 249) skewY(-2)">
+  <path d="M0 18H960V130H0z" fill="#1c4648"/>
+  <path fill="#407568" d="M28 132V94a54 54 0 01108 0v38zm140 0V94a54 54 0 01108 0v38zm140 0V94a54 54 0 01108 0v38zm140 0V94a54 54 0 01108 0v38zm140 0V94a54 54 0 01108 0v38zm140 0V94a54 54 0 01108 0v38zm140 0V94a54 54 0 01108 0v38z"/>
+  <path d="M0 15H960v14H0z" fill="#d78543"/><path d="M0 10H960v7H0z" fill="#163b40"/>
+  <path d="M0 25H960" stroke="#f8b366" stroke-width="4"/>
+  <path d="M0 5H960" stroke="#173e41" stroke-width="8" stroke-dasharray="9 5"/>
+  <g transform="translate(380 -62)">
+   <use href="#coach" x="146" y="2"/><use href="#coach" x="295" y="2"/><use href="#coach" x="444" y="2"/>
+   <path d="M4 55q-7-13 10-26Q50 0 75 0h62q7 0 7 6v48z" fill="#fffaeb"/>
+   <path d="M6 53q6 8 19 10h111l8-11z" fill="#0e3f41"/>
+   <path d="M8 52h136v-7H65l-34-22-22 6z" fill="#dfe7d6"/>
+   <path d="M30 17Q55 0 74 0h59q10 0 11 5H80q-25 0-41 13z" fill="#82a09b"/>
+   <path d="M11 31Q29 13 59 9l-7 16-20 6z" fill="url(#glass)"/>
+   <path d="M9 31q17 0 42-5l8-17q14-2 31-1L79 31l-22 5Q65 42 90 42h54v5H90L60 45 38 56H13Q-8 52 9 31" fill="url(#tip)"/>
+   <path d="M59 26l7-14h14l-6 12z" fill="#1c4848"/>
+   <path fill="#163d42" d="M91 12h53v21H84z"/><rect x="97" y="15" width="15" height="13" rx="2" fill="#639495"/><rect x="118" y="15" width="15" height="13" rx="2" fill="#639495"/>
+   <path d="M11 39l15-1-5 5H8z" fill="#fcf0ad"/><path d="M3 49h21l19-7" fill="none" stroke="#fff5db" stroke-width="2"/>
+   <path d="M53 51q32-2 47 1" fill="none" stroke="#a6bfad" stroke-width="2"/>
+   <path d="M108 2L90-12l30-8m-6-2h20" fill="none" stroke="#2b4842" stroke-width="3"/>
+  </g>
+  <path stroke="#25443d" d="M0 13h960" stroke-width="4"/>
+ </g>
+ <path fill="#0f4948" d="M0 221Q83 203 194 250T440 305Q560 265 738 269L960 221V340H0"/>
+ <g fill="#123f40"><use href="#pines" transform="translate(22 113) scale(2.9)"/><use href="#pines" transform="translate(170 159) scale(1.8)"/><use href="#pines" transform="translate(811 182) scale(1.84)"/><use href="#pines" transform="translate(885 80) scale(3.1)"/></g>
+ <g fill="#256454"><use href="#pines" transform="translate(85 174) scale(1.95)"/><use href="#pines" transform="translate(230 222) scale(1.64)"/><use href="#pines" transform="translate(768 239) scale(1.34)"/></g>
+</svg>

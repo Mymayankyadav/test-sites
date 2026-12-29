@@ -1,0 +1,65 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [3 0 R] >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 1209 >>
+stream
+.065 .24 .25 rg
+0 676 595 166 re f
+1 .8 .28 rg
+BT /F2 14 Tf 44 780 Td (MERIDIAN    /    MATHEMATICS) Tj ET
+1 1 1 rg
+BT /F2 37 Tf 44 712 Td (Paths and loops) Tj ET
+.065 .24 .25 rg
+BT /F2 18 Tf 44 635 Td (1    A path) Tj ET
+BT /F1 14 Tf 44 603 Td (A path in X is a continuous function p from [0, 1] to X.) Tj ET
+BT /F1 14 Tf 44 579 Td (It starts at p\(0\) and ends at p\(1\).) Tj ET
+.95 .96 .92 rg
+44 393 506 148 re f
+.07 .25 .24 RG 4 w 94 447 m 177 630 348 312 496 489 c S
+1 .42 .24 rg
+88 441 12 12 re f
+490 483 12 12 re f
+.065 .24 .25 rg
+BT /F1 12 Tf 80 418 Td (Start) Tj ET
+BT /F1 12 Tf 477 512 Td (End) Tj ET
+BT /F2 18 Tf 44 347 Td (2    A loop) Tj ET
+BT /F1 14 Tf 44 312 Td (When the endpoints of a path coincide, we call it a loop.) Tj ET
+BT /F1 14 Tf 44 286 Td (A circle traced once is a loop. A constant path is also a loop.) Tj ET
+BT /F2 18 Tf 44 225 Td (Try it) Tj ET
+BT /F1 14 Tf 44 190 Td (Draw a path on a sheet of paper, then draw a loop. Can you) Tj ET
+BT /F1 14 Tf 44 165 Td (describe a path in the plane that joins any two chosen points?) Tj ET
+.98 .76 .28 rg
+44 99 508 3 re f
+.065 .24 .25 rg
+BT /F1 11 Tf 44 67 Td (Made-up study notes   /   Dev Sen) Tj ET
+BT /F1 11 Tf 514 67 Td (1 / 1) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Root 1 0 R /Size 7 >>
+startxref
+1656
+%%EOF

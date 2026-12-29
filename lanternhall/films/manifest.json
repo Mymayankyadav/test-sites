@@ -1,0 +1,68 @@
+[
+  {
+    "id": "orbit-study",
+    "title": "Orbit Study",
+    "seconds": 16,
+    "width": 480,
+    "height": 270,
+    "fps": 12,
+    "audio": "clock-audible.mp3",
+    "mp4": 135092,
+    "webm": 134902
+  },
+  {
+    "id": "paper-boats",
+    "title": "Paper Boats",
+    "seconds": 16,
+    "width": 480,
+    "height": 270,
+    "fps": 12,
+    "audio": "paper-audible.mp3",
+    "mp4": 169398,
+    "webm": 175169
+  },
+  {
+    "id": "pendulum-room",
+    "title": "Pendulum Room",
+    "seconds": 16,
+    "width": 480,
+    "height": 270,
+    "fps": 12,
+    "audio": "clock-audible.mp3",
+    "mp4": 174070,
+    "webm": 284539
+  },
+  {
+    "id": "passing-windows",
+    "title": "Passing Windows",
+    "seconds": 16,
+    "width": 480,
+    "height": 270,
+    "fps": 12,
+    "audio": "paper-audible.mp3",
+    "mp4": 157128,
+    "webm": 154471
+  },
+  {
+    "id": "colour-walk",
+    "title": "Colour Walk",
+    "seconds": 16,
+    "width": 480,
+    "height": 270,
+    "fps": 12,
+    "audio": "clock-audible.mp3",
+    "mp4": 190801,
+    "webm": 248368
+  },
+  {
+    "id": "night-signals",
+    "title": "Night Signals",
+    "seconds": 16,
+    "width": 480,
+    "height": 270,
+    "fps": 12,
+    "audio": "paper-audible.mp3",
+    "mp4": 134864,
+    "webm": 126185
+  }
+]

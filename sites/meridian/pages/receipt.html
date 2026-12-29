@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#113f3a">
+  <title>Exam receipt · Meridian University</title>
+  <link rel="icon" href="art/crest.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="portal.css">
+  <script defer src="town.js"></script>
+  <script type="module" src="portal.js"></script>
+</head>
+<body data-page="receipt">
+  <a href="#main" class="skip">Skip to content</a>
+  <header>
+    <div class="wrap masthead">
+      <a class="brand" href="index.html"><img src="art/crest.svg" width="42" height="48" alt="">
+        <span>Meridian University<small>Student portal</small></span>
+      </a>
+      <div id="account"></div>
+    </div>
+  </header>
+  <nav aria-label="Student portal">
+    <div class="wrap">
+      <a href="index.html">Notices</a>
+      <a href="courses.html">My courses</a>
+      <a href="assignments.html">Assignments</a>
+      <a href="marks.html">Marks</a>
+      <a href="timetable.html">Timetable</a>
+      <a href="exams.html" aria-current="page">Exams</a>
+    </div>
+  </nav>
+  <main class="wrap" id="main" tabindex="-1">
+    <div id="error" role="alert" hidden></div>
+    <div id="loading" role="status"><span class="spindle"></span> Loading exam receipt…</div>
+    <section id="content" aria-label="Exam receipt"></section>
+    <noscript>Turn on JavaScript to use the student portal.</noscript>
+  </main>
+  <footer class="wrap"><span>Meridian is a made-up university. Use fictional names and files.</span><span>All times in IST</span></footer>
+  <dialog id="warning" aria-labelledby="warning-title">
+    <div class="eyebrow">Account security</div>
+    <h2 id="warning-title">Still studying?</h2>
+    <p>You will be signed out in <strong id="countdown" role="timer"></strong>.</p>
+    <div class="actions"><button id="stay">Stay signed in</button><button class="secondary" id="leave">Sign out</button></div>
+    <p id="warning-error" role="alert" hidden></p>
+  </dialog>
+</body>
+</html>

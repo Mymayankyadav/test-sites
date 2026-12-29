@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#151419">
+  <title>Lantern Hall · Cinema</title>
+  <link rel="icon" href="lantern.svg">
+  <link rel="stylesheet" href="hall.css">
+  <script src="town.js"></script>
+  <script type="module" src="hall.js"></script>
+</head>
+<body>
+  <header><div class="wrap masthead">
+    <a class="brand" href="#films"><img src="lantern.svg" alt="" width="33" height="38">Lantern Hall</a>
+    <nav aria-label="Library"><a href="#films">Films</a><a href="#sound">Sound</a><a href="#downloads">Downloads</a></nav>
+    <button id="account" class="outline">Sign in</button>
+  </div></header>
+  <div id="loading" role="status"><span class="spinner"></span>Loading the programme…</div>
+  <div id="alert" role="alert" hidden></div>
+  <main id="hall" class="wrap"></main>
+  <noscript>Turn on JavaScript to use the cinema player.</noscript>
+  <footer class="wrap"><img src="lantern.svg" alt="" width="22" height="24">Lantern Hall is a made-up cinema for browser tests.</footer>
+  <dialog id="door" aria-labelledby="auth-title"></dialog>
+</body>
+</html>
