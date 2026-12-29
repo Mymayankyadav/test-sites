@@ -1,0 +1,60 @@
+[
+  { "at": "2026-12-29 08:10", "rules": { "stock": { "nila-5": 14, "tara-lite": 20 } }, "why": "Opening-day delivery reaches the shop." },
+  { "at": "2026-12-29 17:30", "rules": { "sale": { "phone": "nila-5", "until": "2026-12-29T21:00:00+05:30", "paise": 3999900 } }, "why": "A short evening Nila 5 offer." },
+  { "at": "2026-12-29 21:05", "rules": { "sale": null }, "why": "The evening offer has ended." },
+
+  { "at": "2026-12-30 09:00", "rules": { "prices": { "aamra-one": 2799900 } }, "why": "A lower supplier price reaches Aamra One." },
+  { "at": "2026-12-30 13:20", "rules": { "stock": { "vaayu-note": 2 } }, "why": "Only two Vaayu Note phones remain in today's allocation." },
+  { "at": "2026-12-30 18:40", "rules": { "stock": { "vaayu-note": 0 } }, "why": "The remaining Vaayu Note allocation is sold out." },
+  { "at": "2026-12-30 21:15", "rules": { "stock": { "vaayu-note": 9 } }, "why": "An evening delivery brings Vaayu Note back." },
+
+  { "at": "2026-12-31 08:45", "rules": { "stock": { "megha-fold": 6, "peepal-plus": 15 } }, "why": "New Year's Eve stock check." },
+  { "at": "2026-12-31 16:00", "rules": { "hidden": true }, "why": "Members can see the early evening prices after signing in." },
+  { "at": "2026-12-31 20:00", "rules": { "hidden": false, "sale": { "phone": "megha-fold", "until": "2026-12-31T23:15:00+05:30", "paise": 6599900 } }, "why": "The late Megha Fold offer opens to everyone." },
+  { "at": "2026-12-31 23:20", "rules": { "sale": null }, "why": "The year-end offer closes." },
+
+  { "at": "2027-01-01 09:30", "rules": { "prices": { "nila-5": 4099900 } }, "why": "Nila 5 starts the year at a lower regular price." },
+  { "at": "2027-01-01 11:15", "rules": { "sale": { "phone": "tara-max", "until": "2027-01-01T18:00:00+05:30", "paise": 2999900 } }, "why": "A daytime Tara Max holiday offer." },
+  { "at": "2027-01-01 18:05", "rules": { "sale": null, "stock": { "tara-max": 7 } }, "why": "The holiday offer closes with seven phones allocated." },
+
+  { "at": "2027-01-02 09:10", "rules": { "stock": { "megha-8": 12 } }, "why": "A quiet morning replenishment." },
+  { "at": "2027-01-02 13:40", "rules": { "prices": { "peepal-plus": 2194900 } }, "why": "A small supplier credit lowers Peepal Plus by fifty rupees." },
+  { "at": "2027-01-02 20:30", "rules": { "prices": { "peepal-plus": null } }, "why": "The small supplier credit ends; the catalogue price returns." },
+
+  { "at": "2027-01-03 08:50", "rules": { "gone": ["nila-mini"] }, "why": "The outgoing Nila Mini listing closes while its last batch is checked." },
+  { "at": "2027-01-03 14:10", "rules": { "stock": { "aamra-one": 2 } }, "why": "Two Aamra One phones remain after the weekend allocation." },
+  { "at": "2027-01-03 19:20", "rules": { "stock": { "aamra-one": 0 } }, "why": "Aamra One is sold out until the next delivery." },
+
+  { "at": "2027-01-04 08:30", "rules": { "stock": { "aamra-one": 16 }, "hidden": true }, "why": "Aamra One is restocked during the morning members' window." },
+  { "at": "2027-01-04 12:30", "rules": { "hidden": false }, "why": "The morning members' window ends." },
+  { "at": "2027-01-04 18:00", "rules": { "sale": { "phone": "vaayu-s", "until": "2027-01-04T21:30:00+05:30", "paise": 3499900 } }, "why": "A short after-work Vaayu S offer." },
+  { "at": "2027-01-04 21:35", "rules": { "sale": null }, "why": "The Vaayu S evening offer ends." },
+
+  { "at": "2027-01-05 09:15", "rules": { "stock": { "peepal-go": 2 }, "prices": { "aamra-one": null } }, "why": "Aamra One returns to its catalogue price; two Peepal Go phones remain." },
+  { "at": "2027-01-05 14:25", "rules": { "stock": { "peepal-go": 0 } }, "why": "Peepal Go sells out for the afternoon." },
+  { "at": "2027-01-05 19:10", "rules": { "stock": { "peepal-go": 18 } }, "why": "An evening delivery restores the entry-level phone." },
+
+  { "at": "2027-01-06 08:40", "rules": { "prices": { "aamra-pro": 4699900 } }, "why": "A smaller supplier allocation raises Aamra Pro's regular price." },
+  { "at": "2027-01-06 13:15", "rules": { "gone": [], "stock": { "nila-mini": 5 } }, "why": "A checked final batch of Nila Mini returns to sale." },
+  { "at": "2027-01-06 18:45", "rules": { "prices": { "nila-5": 4199900 } }, "why": "Nila 5's New Year regular-price reduction ends." },
+
+  { "at": "2027-01-07 09:05", "rules": { "stock": { "tara-lite": 19 } }, "why": "Quiet-day stock count for Tara Lite." },
+  { "at": "2027-01-07 14:00", "rules": { "stock": { "megha-8": 13 } }, "why": "One additional Megha 8 is allocated from the stockroom." },
+  { "at": "2027-01-07 20:10", "rules": { "stock": { "peepal-plus": 14 } }, "why": "The evening stock count adjusts Peepal Plus." },
+
+  { "at": "2027-01-08 09:20", "rules": { "prices": { "nila-5": 3999900, "aamra-pro": null } }, "why": "A new supplier batch lowers Nila 5 and restores Aamra Pro's catalogue price." },
+  { "at": "2027-01-08 17:45", "rules": { "sale": { "phone": "vaayu-note", "until": "2027-01-08T21:15:00+05:30", "paise": 2499900 } }, "why": "Friday evening Vaayu Note offer." },
+  { "at": "2027-01-08 21:20", "rules": { "sale": null }, "why": "The Friday offer ends." },
+
+  { "at": "2027-01-09 08:35", "rules": { "gone": ["nila-mini"] }, "why": "The final Nila Mini batch has ended and the model is no longer sold." },
+  { "at": "2027-01-09 12:10", "rules": { "hidden": true }, "why": "The weekend member-price window opens." },
+  { "at": "2027-01-09 18:10", "rules": { "hidden": false, "stock": { "megha-fold": 2 } }, "why": "Public prices return; two Megha Fold phones remain." },
+
+  { "at": "2027-01-10 09:45", "rules": { "stock": { "megha-fold": 0 } }, "why": "The folding phone is sold out for the morning." },
+  { "at": "2027-01-10 14:30", "rules": { "stock": { "megha-fold": 8 }, "sale": { "phone": "peepal-plus", "until": "2027-01-10T20:30:00+05:30", "paise": 1999900 } }, "why": "Sunday delivery and a small-phone afternoon offer." },
+  { "at": "2027-01-10 20:35", "rules": { "sale": null }, "why": "The Sunday offer closes." },
+
+  { "at": "2027-01-11 08:25", "rules": { "stock": { "tara-max": 15, "vaayu-s": 12 } }, "why": "Monday's delivery refreshes the regular range." },
+  { "at": "2027-01-11 13:35", "rules": { "prices": { "nila-5": null }, "stock": { "aamra-pro": 10 } }, "why": "Nila 5 returns to the catalogue price as the supplier offer ends." },
+  { "at": "2027-01-11 19:50", "rules": { "stock": { "megha-8": 14 }, "sale": null, "hidden": false }, "why": "An ordinary evening stock update closes the first fortnight." }
+]

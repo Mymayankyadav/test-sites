@@ -1,0 +1,435 @@
+[
+  {
+    "at": "2026-12-29 09:00",
+    "rules": {
+      "holiday": false,
+      "notice": "The fictional office is open. Your three labelled practice cases are ready to explore."
+    },
+    "why": "The first morning desk opens"
+  },
+  {
+    "at": "2026-12-29 11:20",
+    "rules": {
+      "stage": {
+        "NS-1041": "question"
+      },
+      "ask": {
+        "NS-1041": "Please confirm where the reading circle will keep its drinking-water table."
+      }
+    },
+    "why": "The reading-circle practice case receives a practical question"
+  },
+  {
+    "at": "2026-12-29 14:10",
+    "rules": {
+      "notice": "A helper’s name and role make an application easier to read. You can keep a partial draft at any step."
+    },
+    "why": "A midday form-help note"
+  },
+  {
+    "at": "2026-12-29 16:35",
+    "rules": {
+      "stage": {
+        "NS-1041": "reading"
+      },
+      "ask": {
+        "NS-1041": ""
+      },
+      "notice": "The desk has found the water-table detail in the practice plan. Reading continues."
+    },
+    "why": "The sample clarification is resolved from the plan"
+  },
+  {
+    "at": "2026-12-30 09:15",
+    "rules": {
+      "stage": {
+        "NS-1041": "granted"
+      },
+      "notice": "The reading-circle practice case has a decision. Open its reference to read the office message."
+    },
+    "why": "The first practice case is granted"
+  },
+  {
+    "at": "2026-12-30 11:40",
+    "rules": {
+      "stage": {
+        "NS-1042": "question"
+      },
+      "ask": {
+        "NS-1042": "Which helper will keep the courtyard entrance clear while the craft stall is open?"
+      }
+    },
+    "why": "The craft-stall practice case asks about access support"
+  },
+  {
+    "at": "2026-12-30 16:25",
+    "rules": {
+      "notice": "Replies can be sent from the application’s tracking page. Your answer stays with its question."
+    },
+    "why": "An afternoon reminder about replying"
+  },
+  {
+    "at": "2026-12-31 09:10",
+    "rules": {
+      "stage": {
+        "NS-1042": "reading"
+      },
+      "ask": {
+        "NS-1042": ""
+      },
+      "notice": "The craft-stall plan has moved back to the reading desk."
+    },
+    "why": "The sample access detail is checked"
+  },
+  {
+    "at": "2026-12-31 12:05",
+    "rules": {
+      "stage": {
+        "NS-1043": "refused"
+      },
+      "reasons": {
+        "NS-1043": "The lawn is reserved for a safety inspection on the requested date. Choose a different date or place before sending a new application."
+      }
+    },
+    "why": "The bench-repair practice refusal receives a clearer reason"
+  },
+  {
+    "at": "2026-12-31 15:30",
+    "rules": {
+      "notice": "The fictional office will be on holiday tomorrow. Online drafts, applications and replies remain available."
+    },
+    "why": "A holiday notice is posted before closing"
+  },
+  {
+    "at": "2026-12-31 17:00",
+    "rules": {
+      "holiday": true,
+      "notice": "The holiday desk is closed. Online drafts, applications and replies are still accepted."
+    },
+    "why": "The year-end desk closes"
+  },
+  {
+    "at": "2027-01-01 10:00",
+    "rules": {
+      "holiday": true,
+      "notice": "A quiet holiday at the fictional office. Online forms stay open; staff will read them on the next working day."
+    },
+    "why": "The holiday morning notice"
+  },
+  {
+    "at": "2027-01-01 13:30",
+    "rules": {
+      "notice": "You can save an unfinished application today. File limits and all form hints work as usual."
+    },
+    "why": "A quiet afternoon draft reminder"
+  },
+  {
+    "at": "2027-01-01 17:00",
+    "rules": {
+      "notice": "The office remains on holiday. The Saturday help desk is due to open at 09:00; online forms stay open."
+    },
+    "why": "The next help-desk opening is posted"
+  },
+  {
+    "at": "2027-01-02 09:00",
+    "rules": {
+      "holiday": false,
+      "notice": "The fictional Saturday help desk is open until 13:00. Online forms stay open all day."
+    },
+    "why": "A short Saturday shift begins"
+  },
+  {
+    "at": "2027-01-02 11:10",
+    "rules": {
+      "stage": {
+        "NS-1042": "granted"
+      },
+      "ask": {
+        "NS-1042": ""
+      },
+      "notice": "The craft-stall practice case is granted. It is a simulation, not a real permission."
+    },
+    "why": "The craft-stall practice decision is recorded"
+  },
+  {
+    "at": "2027-01-02 13:00",
+    "rules": {
+      "holiday": true,
+      "notice": "The Saturday desk has closed. You can still save, send and reply online."
+    },
+    "why": "The short shift ends"
+  },
+  {
+    "at": "2027-01-03 09:00",
+    "rules": {
+      "holiday": true,
+      "notice": "Sunday at the fictional office: the desk is closed and online forms remain open."
+    },
+    "why": "A quiet Sunday morning"
+  },
+  {
+    "at": "2027-01-03 12:30",
+    "rules": {
+      "notice": "Need a smaller venue? Canal Reading Room holds 24 people; choose a place that fits your group."
+    },
+    "why": "A Sunday capacity reminder"
+  },
+  {
+    "at": "2027-01-03 17:00",
+    "rules": {
+      "notice": "The next office shift begins on Monday at 09:00. Your online drafts and replies are kept."
+    },
+    "why": "The Monday opening is posted"
+  },
+  {
+    "at": "2027-01-04 09:00",
+    "rules": {
+      "holiday": false,
+      "stage": {
+        "NS-1043": "reading"
+      },
+      "notice": "The office is open. The bench-repair practice case has been reopened for a second simulated review."
+    },
+    "why": "The practice review scenario moves to a new stage"
+  },
+  {
+    "at": "2027-01-04 11:35",
+    "rules": {
+      "stage": {
+        "NS-1043": "question"
+      },
+      "ask": {
+        "NS-1043": "How will the helpers keep people away from the repair area while the bench is being worked on?"
+      }
+    },
+    "why": "The practice reviewer asks about a safe work area"
+  },
+  {
+    "at": "2027-01-04 14:15",
+    "rules": {
+      "notice": "A signature needs a small drawn stroke, not a single tap. You can clear it and try again before sending."
+    },
+    "why": "The afternoon help note explains the signature field"
+  },
+  {
+    "at": "2027-01-04 16:40",
+    "rules": {
+      "notice": "The bench-repair practice case is waiting for its work-area detail. Open the reference to answer."
+    },
+    "why": "The afternoon queue note"
+  },
+  {
+    "at": "2027-01-05 09:15",
+    "rules": {
+      "stage": {
+        "NS-1043": "reading"
+      },
+      "ask": {
+        "NS-1043": ""
+      },
+      "notice": "The sample work-area note has been found in the plan. The practice review continues."
+    },
+    "why": "The sample question is resolved by the desk"
+  },
+  {
+    "at": "2027-01-05 12:20",
+    "rules": {
+      "stage": {
+        "NS-1043": "refused"
+      },
+      "reasons": {
+        "NS-1043": "The requested lawn remains unavailable during scheduled safety work. A new application needs a different date or venue."
+      }
+    },
+    "why": "The practice review ends with a specific refusal"
+  },
+  {
+    "at": "2027-01-05 16:30",
+    "rules": {
+      "notice": "A refusal includes a reason. Your original application and its files remain available in your account."
+    },
+    "why": "The desk explains how to read a decision"
+  },
+  {
+    "at": "2027-01-06 09:05",
+    "rules": {
+      "stage": {
+        "NS-1041": "question"
+      },
+      "ask": {
+        "NS-1041": "For this new practice check, where will a temporary access ramp be placed?",
+        "NS-1042": ""
+      },
+      "notice": "The reading-circle practice case now demonstrates a new follow-up question."
+    },
+    "why": "A new question text starts another labelled practice scenario"
+  },
+  {
+    "at": "2027-01-06 13:25",
+    "rules": {
+      "notice": "A changed office question needs a fresh answer. A reply to an older question will not be attached to the new one."
+    },
+    "why": "The desk explains question-version checks"
+  },
+  {
+    "at": "2027-01-06 16:20",
+    "rules": {
+      "stage": {
+        "NS-1041": "granted"
+      },
+      "ask": {
+        "NS-1041": ""
+      },
+      "notice": "The access-ramp practice check is complete. The reading-circle practice case is granted."
+    },
+    "why": "The sample follow-up is resolved"
+  },
+  {
+    "at": "2027-01-07 09:00",
+    "rules": {
+      "notice": "The fictional office is open. Please use made-up names and .test email addresses throughout the form."
+    },
+    "why": "The morning privacy reminder"
+  },
+  {
+    "at": "2027-01-07 12:10",
+    "rules": {
+      "stage": {
+        "NS-1042": "question"
+      },
+      "ask": {
+        "NS-1042": "Which helper will check that the courtyard is clean after the craft stall closes?"
+      }
+    },
+    "why": "The craft-stall case demonstrates a new clean-up question"
+  },
+  {
+    "at": "2027-01-07 16:30",
+    "rules": {
+      "notice": "Your reply can be short and clear. Name the helper and describe the check they will make."
+    },
+    "why": "An afternoon reply-writing hint"
+  },
+  {
+    "at": "2027-01-08 09:10",
+    "rules": {
+      "stage": {
+        "NS-1042": "reading"
+      },
+      "ask": {
+        "NS-1042": ""
+      }
+    },
+    "why": "The sample clean-up detail has been checked"
+  },
+  {
+    "at": "2027-01-08 11:50",
+    "rules": {
+      "stage": {
+        "NS-1042": "granted"
+      },
+      "notice": "The craft-stall practice case is granted again after its follow-up check."
+    },
+    "why": "The follow-up practice decision is recorded"
+  },
+  {
+    "at": "2027-01-08 14:05",
+    "rules": {
+      "notice": "If another device saved your draft, compare the two versions. Keep yours or load the newer saved version explicitly."
+    },
+    "why": "The desk explains draft conflicts"
+  },
+  {
+    "at": "2027-01-08 16:45",
+    "rules": {
+      "notice": "Tomorrow’s fictional Saturday desk has a short 09:00–13:00 shift. Online forms stay open."
+    },
+    "why": "Saturday hours are posted"
+  },
+  {
+    "at": "2027-01-09 09:00",
+    "rules": {
+      "holiday": false,
+      "notice": "The Saturday help desk is open. Online applications never need a real payment."
+    },
+    "why": "The second short Saturday shift opens"
+  },
+  {
+    "at": "2027-01-09 11:15",
+    "rules": {
+      "reasons": {
+        "NS-1043": "The lawn is unavailable for the requested repair date because its safety work is not complete. Choose another place or date for a new application."
+      },
+      "notice": "The bench-repair practice decision now includes a more detailed explanation."
+    },
+    "why": "A practice refusal reason is clarified"
+  },
+  {
+    "at": "2027-01-09 13:00",
+    "rules": {
+      "holiday": true,
+      "notice": "The Saturday desk is closed. Online drafts, applications and replies are still accepted."
+    },
+    "why": "The short shift ends"
+  },
+  {
+    "at": "2027-01-10 09:00",
+    "rules": {
+      "holiday": true,
+      "notice": "A quiet Sunday. The office desk is closed; your online work remains available."
+    },
+    "why": "The Sunday notice"
+  },
+  {
+    "at": "2027-01-10 12:30",
+    "rules": {
+      "notice": "Each file can be at most 180,000 bytes. The attachment and camera photo together can be at most 300,000 bytes."
+    },
+    "why": "A Sunday file-size reminder"
+  },
+  {
+    "at": "2027-01-10 17:00",
+    "rules": {
+      "notice": "The office reopens on Monday at 09:00. You can keep working online before then."
+    },
+    "why": "The next shift is announced"
+  },
+  {
+    "at": "2027-01-11 09:00",
+    "rules": {
+      "holiday": false,
+      "notice": "The fictional office is open. Your three practice cases and your own submitted references remain separate."
+    },
+    "why": "The next full working week begins"
+  },
+  {
+    "at": "2027-01-11 11:40",
+    "rules": {
+      "stage": {
+        "NS-1041": "granted",
+        "NS-1042": "granted",
+        "NS-1043": "refused"
+      },
+      "ask": {
+        "NS-1041": "",
+        "NS-1042": "",
+        "NS-1043": ""
+      }
+    },
+    "why": "The first fortnight’s practice decisions are restated"
+  },
+  {
+    "at": "2027-01-11 14:10",
+    "rules": {
+      "notice": "Taking an application back is final. Its reference and original files remain in your account."
+    },
+    "why": "The afternoon note explains withdrawal"
+  },
+  {
+    "at": "2027-01-11 17:00",
+    "rules": {
+      "notice": "The day’s desk has finished. Online forms remain open, and the next office shift will read new submissions."
+    },
+    "why": "The first fortnight closes without discarding any work"
+  }
+]

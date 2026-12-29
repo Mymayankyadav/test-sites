@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 340" role="img" aria-label="An illustrated paper receipt from the fictional Common Ground office, marked received."><rect width="440" height="340" fill="#f4f1e9"/>
+ <circle cx="222" cy="172" r="131" fill="#e3e8d9"/>
+ <g transform="translate(101 35) rotate(-7 110 140)">
+  <path d="M0 0h220v268l-18-8-18 8-18-8-18 8-18-8-18 8-18-8-18 8-18-8-18 8-18-8-18 8Z" fill="#fffdf7" stroke="#173b49" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M28 35h95m-95 19h164m-164 39h164m-164 25h141m-141 25h156m-156 25h102" stroke="#a3b8ac" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="169" cy="40" r="18" fill="#e8c66b"/>
+  <path d="M160 44V32h18v12m-14 0v-6h10v6" fill="none" stroke="#173b49" stroke-width="3"/>
+ </g>
+ <g transform="translate(243 206) rotate(8)">
+  <rect x="-107" y="-36" width="214" height="83" rx="9" fill="#f4f1e9" stroke="#c76d42" stroke-width="4"/>
+  <rect x="-98" y="-27" width="196" height="65" rx="4" fill="none" stroke="#c76d42" stroke-width="2"/>
+  <text x="0" y="4" font-family="Arial,sans-serif" font-size="29" font-weight="700" text-anchor="middle" letter-spacing="2" fill="#c76d42">RECEIVED</text>
+  <text x="0" y="28" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="1.2" fill="#c76d42">MADE-UP OFFICE</text>
+ </g>
+ <path d="M73 292h96m135 9h69" stroke="#bdc9bc" stroke-width="4" stroke-linecap="round"/>
+</svg>

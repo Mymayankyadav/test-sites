@@ -1,0 +1,391 @@
+[
+  {
+    "at": "2026-12-29 08:10",
+    "rules": {
+      "breaking": "Morning edition: a river notebook, a market count and the stories behind ordinary doors."
+    },
+    "why": "Opening-day morning edition"
+  },
+  {
+    "at": "2026-12-29 12:35",
+    "rules": {
+      "commentsClosed": [
+        "river-minute"
+      ]
+    },
+    "why": "The live desk pauses comments while preparing the midday update"
+  },
+  {
+    "at": "2026-12-29 16:20",
+    "rules": {
+      "corrections": {
+        "river-minute": "Live-desk note: the notebook is a changing fictional scene. Update times are shown in India Standard Time."
+      }
+    },
+    "why": "The live desk adds a clear note about its clock and fictional scene"
+  },
+  {
+    "at": "2026-12-29 19:10",
+    "rules": {
+      "commentsClosed": [],
+      "breaking": ""
+    },
+    "why": "Evening moderation returns and the morning banner comes down"
+  },
+  {
+    "at": "2026-12-30 07:30",
+    "rules": {
+      "released": [
+        "lantern-walk"
+      ],
+      "breaking": "New in the edition: a walk through a town lit by handmade lanterns."
+    },
+    "why": "The lantern walk joins the morning edition"
+  },
+  {
+    "at": "2026-12-30 13:10",
+    "rules": {
+      "commentsClosed": [
+        "twenty-windows"
+      ]
+    },
+    "why": "The picture desk takes a short moderation break"
+  },
+  {
+    "at": "2026-12-30 20:30",
+    "rules": {
+      "commentsClosed": [],
+      "breaking": ""
+    },
+    "why": "Picture discussion reopens for evening readers"
+  },
+  {
+    "at": "2026-12-31 08:05",
+    "rules": {
+      "breaking": "The year-end edit: small repairs, shared rooms and streets worth walking."
+    },
+    "why": "A year-end selection on the front page"
+  },
+  {
+    "at": "2026-12-31 12:40",
+    "rules": {
+      "corrections": {
+        "market-count": "Chart note: the bars and the table count the same made-up market visits. They do not show money."
+      }
+    },
+    "why": "A reader asks what the market chart measures"
+  },
+  {
+    "at": "2026-12-31 18:05",
+    "rules": {
+      "subscriber": [
+        "paperfriend"
+      ]
+    },
+    "why": "The fictional paperfriend account receives a temporary reader-pass promotion"
+  },
+  {
+    "at": "2026-12-31 21:00",
+    "rules": {
+      "breaking": ""
+    },
+    "why": "The year-end banner retires for the night"
+  },
+  {
+    "at": "2027-01-01 10:00",
+    "rules": {
+      "breaking": "A quieter New Year edition. Take your time with a long read."
+    },
+    "why": "A late start on a quiet holiday"
+  },
+  {
+    "at": "2027-01-01 15:20",
+    "rules": {
+      "free": 4
+    },
+    "why": "One extra free story for the holiday afternoon"
+  },
+  {
+    "at": "2027-01-01 20:10",
+    "rules": {
+      "free": 3,
+      "breaking": ""
+    },
+    "why": "The normal meter returns; stories already opened stay readable"
+  },
+  {
+    "at": "2027-01-02 07:45",
+    "rules": {
+      "released": [
+        "lantern-walk",
+        "quiet-post"
+      ]
+    },
+    "why": "The second prepared future story opens in the morning edition"
+  },
+  {
+    "at": "2027-01-02 12:10",
+    "rules": {
+      "breaking": "Just added: a quiet post office and the notes people leave behind."
+    },
+    "why": "A midday pointer to the new feature"
+  },
+  {
+    "at": "2027-01-02 17:35",
+    "rules": {
+      "commentsClosed": [
+        "quiet-post"
+      ]
+    },
+    "why": "The new feature’s discussion pauses during the evening moderation change"
+  },
+  {
+    "at": "2027-01-02 20:00",
+    "rules": {
+      "breaking": "",
+      "commentsClosed": []
+    },
+    "why": "The evening edition settles"
+  },
+  {
+    "at": "2027-01-03 08:25",
+    "rules": {
+      "commentsClosed": [
+        "twenty-windows"
+      ],
+      "breaking": "The picture desk is checking the window gallery captions this morning."
+    },
+    "why": "Caption review briefly pauses the gallery discussion"
+  },
+  {
+    "at": "2027-01-03 14:10",
+    "rules": {
+      "corrections": {
+        "twenty-windows": "Caption note: all twenty windows are drawn scenes. Their colours describe the illustrations, not real addresses."
+      }
+    },
+    "why": "The caption desk adds a clearer note"
+  },
+  {
+    "at": "2027-01-03 20:30",
+    "rules": {
+      "commentsClosed": [],
+      "breaking": ""
+    },
+    "why": "The gallery discussion reopens after review"
+  },
+  {
+    "at": "2027-01-04 08:15",
+    "rules": {
+      "removed": [
+        "repair-room"
+      ],
+      "breaking": "The repair-room feature is temporarily withdrawn for an editorial check."
+    },
+    "why": "A feature is held back for review"
+  },
+  {
+    "at": "2027-01-04 12:30",
+    "rules": {
+      "corrections": {
+        "repair-room": "Editor’s note: the repair room and its activities are entirely invented. This story does not announce a real collection point."
+      }
+    },
+    "why": "The desk clarifies the setting before republication"
+  },
+  {
+    "at": "2027-01-04 18:45",
+    "rules": {
+      "removed": [],
+      "breaking": ""
+    },
+    "why": "The repair-room feature returns with its editor’s note"
+  },
+  {
+    "at": "2027-01-05 08:10",
+    "rules": {
+      "breaking": "This week’s reading: the German canal diary and a library story in Hindi."
+    },
+    "why": "The morning desk highlights the two language editions"
+  },
+  {
+    "at": "2027-01-05 12:30",
+    "rules": {
+      "subscriber": [
+        "paperfriend",
+        "canalreader"
+      ]
+    },
+    "why": "A second made-up account receives a temporary reader pass"
+  },
+  {
+    "at": "2027-01-05 20:00",
+    "rules": {
+      "breaking": ""
+    },
+    "why": "The language-edition banner ends"
+  },
+  {
+    "at": "2027-01-06 08:35",
+    "rules": {
+      "commentsClosed": [
+        "german-canal"
+      ]
+    },
+    "why": "A quiet maintenance morning for the German discussion"
+  },
+  {
+    "at": "2027-01-06 16:00",
+    "rules": {
+      "corrections": {
+        "german-canal": "Redaktioneller Hinweis: Der Kanal und alle Personen in diesem Bericht sind erfunden."
+      }
+    },
+    "why": "The German desk makes the fictional setting explicit"
+  },
+  {
+    "at": "2027-01-06 19:40",
+    "rules": {
+      "commentsClosed": []
+    },
+    "why": "The discussion reopens after the language review"
+  },
+  {
+    "at": "2027-01-07 08:10",
+    "rules": {
+      "breaking": "The river notebook changes throughout the day. Keep the page open for the next note."
+    },
+    "why": "The live notebook is featured in the morning"
+  },
+  {
+    "at": "2027-01-07 13:15",
+    "rules": {
+      "free": 4
+    },
+    "why": "A lunchtime extra-reading promotion"
+  },
+  {
+    "at": "2027-01-07 17:45",
+    "rules": {
+      "commentsClosed": [
+        "river-minute"
+      ]
+    },
+    "why": "The busy live discussion pauses briefly for a moderation shift"
+  },
+  {
+    "at": "2027-01-07 20:05",
+    "rules": {
+      "free": 3,
+      "breaking": "",
+      "commentsClosed": []
+    },
+    "why": "Normal reading limits return after the evening edition"
+  },
+  {
+    "at": "2027-01-08 07:55",
+    "rules": {
+      "corrections": {
+        "hindi-library": "संपादकीय टिप्पणी: इस कहानी का पुस्तकालय और इसके सभी पात्र काल्पनिक हैं।"
+      }
+    },
+    "why": "A Hindi editorial note is added"
+  },
+  {
+    "at": "2027-01-08 12:40",
+    "rules": {
+      "commentsClosed": [
+        "hindi-library"
+      ]
+    },
+    "why": "The language desk pauses comments for a short moderation shift"
+  },
+  {
+    "at": "2027-01-08 20:30",
+    "rules": {
+      "commentsClosed": []
+    },
+    "why": "The Hindi story’s comments reopen"
+  },
+  {
+    "at": "2027-01-09 09:05",
+    "rules": {
+      "breaking": "Weekend reading: three streets, told in three parts."
+    },
+    "why": "The multipart feature leads a slower weekend edition"
+  },
+  {
+    "at": "2027-01-09 13:10",
+    "rules": {
+      "removed": [
+        "night-tram"
+      ]
+    },
+    "why": "The tram feature is temporarily withdrawn for a transport-detail review"
+  },
+  {
+    "at": "2027-01-09 20:10",
+    "rules": {
+      "breaking": ""
+    },
+    "why": "The weekend banner comes down"
+  },
+  {
+    "at": "2027-01-10 08:40",
+    "rules": {
+      "removed": [],
+      "corrections": {
+        "night-tram": "Clarification: the tram and its journey are invented. No current transport service or timetable is being described."
+      }
+    },
+    "why": "The tram feature returns with a clarification"
+  },
+  {
+    "at": "2027-01-10 14:10",
+    "rules": {
+      "subscriber": [
+        "paperfriend"
+      ]
+    },
+    "why": "The canalreader promotional pass ends; already opened stories remain available"
+  },
+  {
+    "at": "2027-01-10 21:00",
+    "rules": {
+      "commentsClosed": [
+        "repair-room"
+      ]
+    },
+    "why": "The repair discussion closes overnight"
+  },
+  {
+    "at": "2027-01-11 08:20",
+    "rules": {
+      "commentsClosed": [],
+      "breaking": "Two weeks of The Ledger: return to an old favourite or find a new long read."
+    },
+    "why": "The new morning shift reopens comments"
+  },
+  {
+    "at": "2027-01-11 12:20",
+    "rules": {
+      "free": 4
+    },
+    "why": "One last afternoon bonus story in the first fortnight"
+  },
+  {
+    "at": "2027-01-11 18:45",
+    "rules": {
+      "free": 3
+    },
+    "why": "The normal meter returns after the afternoon promotion"
+  },
+  {
+    "at": "2027-01-11 22:00",
+    "rules": {
+      "breaking": "",
+      "subscriber": []
+    },
+    "why": "The introductory reader passes finish at the end of the fortnight"
+  }
+]

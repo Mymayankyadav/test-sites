@@ -1,0 +1,420 @@
+[
+  {
+    "at": "2026-12-29 10:01",
+    "rules": {
+      "stock": {
+        "nila-5": 16,
+        "peepal-go": 20
+      }
+    },
+    "why": "Opening display replenishment."
+  },
+  {
+    "at": "2026-12-29 14:11",
+    "rules": {
+      "sale": {
+        "phone": "nila-5",
+        "paise": 3894900,
+        "until": "2026-12-29T20:36:00+05:30"
+      }
+    },
+    "why": "First-day afternoon selection offer."
+  },
+  {
+    "at": "2026-12-29 20:41",
+    "rules": {
+      "sale": null
+    },
+    "why": "Afternoon offer finishes."
+  },
+  {
+    "at": "2026-12-30 09:31",
+    "rules": {
+      "prices": {
+        "aamra-pro": 4394900
+      }
+    },
+    "why": "Aamra Pro supplier saving reaches the display."
+  },
+  {
+    "at": "2026-12-30 13:01",
+    "rules": {
+      "stock": {
+        "vaayu-s": 2
+      }
+    },
+    "why": "The current Vaayu S allocation has two phones left."
+  },
+  {
+    "at": "2026-12-30 17:11",
+    "rules": {
+      "stock": {
+        "vaayu-s": 0
+      }
+    },
+    "why": "Vaayu S is sold out for this afternoon."
+  },
+  {
+    "at": "2026-12-30 21:31",
+    "rules": {
+      "stock": {
+        "vaayu-s": 10
+      }
+    },
+    "why": "Evening van brings a fresh Vaayu S allocation."
+  },
+  {
+    "at": "2026-12-31 10:51",
+    "rules": {
+      "hidden": true
+    },
+    "why": "Signed-in shoppers see the New Year preview prices."
+  },
+  {
+    "at": "2026-12-31 17:51",
+    "rules": {
+      "hidden": false
+    },
+    "why": "Preview pricing opens to all visitors."
+  },
+  {
+    "at": "2026-12-31 19:21",
+    "rules": {
+      "sale": {
+        "phone": "megha-fold",
+        "paise": 6594900,
+        "until": "2026-12-31T23:21:00+05:30"
+      }
+    },
+    "why": "Year-end folding-phone special."
+  },
+  {
+    "at": "2026-12-31 23:26",
+    "rules": {
+      "sale": null
+    },
+    "why": "The final evening special ends."
+  },
+  {
+    "at": "2027-01-01 11:21",
+    "rules": {
+      "prices": {
+        "tara-lite": 1494900
+      }
+    },
+    "why": "A small New Year reduction on the entry Tara."
+  },
+  {
+    "at": "2027-01-01 12:51",
+    "rules": {
+      "sale": {
+        "phone": "aamra-one",
+        "paise": 2624900,
+        "until": "2027-01-01T17:51:00+05:30"
+      }
+    },
+    "why": "A daytime Aamra One spotlight."
+  },
+  {
+    "at": "2027-01-01 17:56",
+    "rules": {
+      "sale": null
+    },
+    "why": "The spotlight returns to regular pricing."
+  },
+  {
+    "at": "2027-01-02 10:16",
+    "rules": {
+      "stock": {
+        "megha-8": 14
+      }
+    },
+    "why": "Quiet Saturday display count."
+  },
+  {
+    "at": "2027-01-02 15:06",
+    "rules": {
+      "prices": {
+        "peepal-plus": 2239900
+      }
+    },
+    "why": "A fifty-rupee supplier credit is passed on."
+  },
+  {
+    "at": "2027-01-02 21:06",
+    "rules": {
+      "prices": {
+        "peepal-plus": null
+      }
+    },
+    "why": "The short supplier credit finishes."
+  },
+  {
+    "at": "2027-01-03 10:41",
+    "rules": {
+      "gone": [
+        "nila-mini"
+      ]
+    },
+    "why": "Nila Mini is withdrawn while its next batch is reviewed."
+  },
+  {
+    "at": "2027-01-03 16:11",
+    "rules": {
+      "stock": {
+        "tara-max": 2
+      }
+    },
+    "why": "The final two Tara Max phones remain."
+  },
+  {
+    "at": "2027-01-03 20:31",
+    "rules": {
+      "stock": {
+        "tara-max": 0
+      }
+    },
+    "why": "Tara Max stock is exhausted for the day."
+  },
+  {
+    "at": "2027-01-04 10:11",
+    "rules": {
+      "stock": {
+        "tara-max": 11
+      }
+    },
+    "why": "The Monday shipment restores Tara Max."
+  },
+  {
+    "at": "2027-01-04 13:36",
+    "rules": {
+      "hidden": true
+    },
+    "why": "A brief members-only lunchtime price window opens."
+  },
+  {
+    "at": "2027-01-04 16:51",
+    "rules": {
+      "hidden": false,
+      "gone": []
+    },
+    "why": "Public prices return and the Nila Mini review is complete."
+  },
+  {
+    "at": "2027-01-04 19:11",
+    "rules": {
+      "sale": {
+        "phone": "vaayu-note",
+        "paise": 2494900,
+        "until": "2027-01-04T21:51:00+05:30"
+      }
+    },
+    "why": "After-work Vaayu Note deal."
+  },
+  {
+    "at": "2027-01-04 21:56",
+    "rules": {
+      "sale": null
+    },
+    "why": "The Vaayu Note deal ends."
+  },
+  {
+    "at": "2027-01-05 09:46",
+    "rules": {
+      "prices": {
+        "aamra-pro": null,
+        "nila-5": 4194900
+      }
+    },
+    "why": "A supplier increase lifts Nila 5 while Aamra Pro returns to its normal price."
+  },
+  {
+    "at": "2027-01-05 14:26",
+    "rules": {
+      "stock": {
+        "peepal-go": 2
+      }
+    },
+    "why": "The everyday-phone allocation falls to two."
+  },
+  {
+    "at": "2027-01-05 19:21",
+    "rules": {
+      "stock": {
+        "peepal-go": 0
+      }
+    },
+    "why": "Peepal Go sells out until the morning delivery."
+  },
+  {
+    "at": "2027-01-06 10:06",
+    "rules": {
+      "stock": {
+        "peepal-go": 22
+      }
+    },
+    "why": "The entry-phone display is replenished."
+  },
+  {
+    "at": "2027-01-06 14:51",
+    "rules": {
+      "sale": {
+        "phone": "megha-8",
+        "paise": 1894900,
+        "until": "2027-01-06T20:51:00+05:30"
+      }
+    },
+    "why": "Midweek Megha 8 price drop."
+  },
+  {
+    "at": "2027-01-06 20:56",
+    "rules": {
+      "sale": null
+    },
+    "why": "The midweek deal closes."
+  },
+  {
+    "at": "2027-01-07 10:26",
+    "rules": {
+      "stock": {
+        "aamra-one": 13
+      }
+    },
+    "why": "A quiet weekday reconciliation updates the Aamra One allocation."
+  },
+  {
+    "at": "2027-01-07 15:31",
+    "rules": {
+      "prices": {
+        "tara-lite": 1539900
+      }
+    },
+    "why": "Tara Lite settles fifty rupees below its catalogue price."
+  },
+  {
+    "at": "2027-01-07 21:11",
+    "rules": {
+      "prices": {
+        "tara-lite": null
+      }
+    },
+    "why": "The small adjustment ends."
+  },
+  {
+    "at": "2027-01-08 10:21",
+    "rules": {
+      "hidden": true
+    },
+    "why": "The weekend member window starts."
+  },
+  {
+    "at": "2027-01-08 17:01",
+    "rules": {
+      "hidden": false,
+      "prices": {
+        "nila-5": 3994900
+      }
+    },
+    "why": "Public prices return with a lower Nila 5 price."
+  },
+  {
+    "at": "2027-01-08 18:51",
+    "rules": {
+      "sale": {
+        "phone": "aamra-pro",
+        "paise": 4194900,
+        "until": "2027-01-08T22:51:00+05:30"
+      }
+    },
+    "why": "Friday creator-phone special."
+  },
+  {
+    "at": "2027-01-08 22:56",
+    "rules": {
+      "sale": null
+    },
+    "why": "The creator-phone special finishes."
+  },
+  {
+    "at": "2027-01-09 10:01",
+    "rules": {
+      "stock": {
+        "megha-fold": 2
+      }
+    },
+    "why": "Two folding phones remain in the Saturday allocation."
+  },
+  {
+    "at": "2027-01-09 15:21",
+    "rules": {
+      "stock": {
+        "megha-fold": 0
+      }
+    },
+    "why": "The folding-phone allocation is sold out."
+  },
+  {
+    "at": "2027-01-09 21:21",
+    "rules": {
+      "stock": {
+        "megha-fold": 5
+      }
+    },
+    "why": "A small folding-phone delivery arrives."
+  },
+  {
+    "at": "2027-01-10 10:51",
+    "rules": {
+      "gone": [
+        "nila-mini"
+      ]
+    },
+    "why": "Nila Mini is retired from this shop for now."
+  },
+  {
+    "at": "2027-01-10 14:21",
+    "rules": {
+      "sale": {
+        "phone": "peepal-plus",
+        "paise": 2094900,
+        "until": "2027-01-10T19:21:00+05:30"
+      }
+    },
+    "why": "Sunday everyday-phone offer."
+  },
+  {
+    "at": "2027-01-10 19:26",
+    "rules": {
+      "sale": null
+    },
+    "why": "The Sunday offer finishes."
+  },
+  {
+    "at": "2027-01-11 10:21",
+    "rules": {
+      "prices": {
+        "nila-5": null
+      }
+    },
+    "why": "Nila 5 returns to the regular catalogue price."
+  },
+  {
+    "at": "2027-01-11 15:11",
+    "rules": {
+      "stock": {
+        "nila-5": 14,
+        "aamra-one": 16,
+        "peepal-go": 18
+      }
+    },
+    "why": "The next fortnight starts with a tidy stock allocation."
+  },
+  {
+    "at": "2027-01-11 21:01",
+    "rules": {
+      "hidden": false,
+      "sale": null
+    },
+    "why": "Evening close leaves the public catalogue stable."
+  }
+]

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 128" role="img" aria-label="Nagar Seva. Common Ground office."><rect width="450" height="128" fill="#f4f1e9"/>
+ <circle cx="57" cy="55" r="43" fill="#e8c66b"/>
+ <path d="M23 95V46h68v49M39 95V67a18 18 0 0 1 36 0v28M18 103h78" fill="none" stroke="#173b49" stroke-width="5" stroke-linejoin="round"/>
+ <path d="M23 46l34-19 34 19" fill="none" stroke="#173b49" stroke-width="5" stroke-linejoin="round"/>
+ <text x="119" y="61" font-family="Arial,sans-serif" font-size="42" font-weight="700" letter-spacing="-1" fill="#173b49">Nagar Seva</text>
+ <text x="122" y="94" font-family="Arial,sans-serif" font-size="22" fill="#5f8e87">Common Ground office</text>
+</svg>
